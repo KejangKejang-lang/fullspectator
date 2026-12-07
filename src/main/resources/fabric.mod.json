@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fullspectator",
+  "version": "${version}",
+  "name": "Full Spectator",
+  "description": "Spectator terlihat full badan (transparan) dan player invisible terlihat transparan. Client-side only.",
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    { "config": "fullspectator.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
